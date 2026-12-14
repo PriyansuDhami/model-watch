@@ -1,0 +1,101 @@
+{
+  "dataset_rows": 1503,
+  "physical_configuration_groups": 106,
+  "train_rows": 887,
+  "validation_rows": 301,
+  "test_rows": 315,
+  "split": "group-disjoint physical configurations; no claim of temporal deployment validation",
+  "validation_mae": {
+    "mean": 5.636321929532149,
+    "forest": 1.8514652848098156,
+    "hist_gradient": 1.559834303004204
+  },
+  "selected": "hist_gradient",
+  "test_mae_db": 2.249716015937002,
+  "test_rmse_db": 3.069810727875649,
+  "test_mean_baseline_mae_db": 5.384590526962748,
+  "schema_hash": "053a2c552ccd52c110c1bbd7cb6a7fcf91260a883f7346a37a76dc66dd3ca75d",
+  "archive_sha256": "5c7767ba53ad827d3f48ba1eb9434117f4892df8f10bc4c99e118a9e8a7ae07c",
+  "unchanged_replay": {
+    "features": {
+      "frequency": {
+        "ks_statistic": 0.038556933483652744,
+        "p_value": 0.8765954094771989,
+        "psi": 0.02028938627550193,
+        "outside_reference_range_fraction": 0.0,
+        "flag": false
+      },
+      "angle": {
+        "ks_statistic": 0.04384817737692592,
+        "p_value": 0.7607421753558052,
+        "psi": 0.026671068111636144,
+        "outside_reference_range_fraction": 0.0,
+        "flag": false
+      },
+      "chord": {
+        "ks_statistic": 0.030574971815107155,
+        "p_value": 0.9795928352556529,
+        "psi": 0.014532850649356851,
+        "outside_reference_range_fraction": 0.0,
+        "flag": false
+      },
+      "velocity": {
+        "ks_statistic": 0.05919954904171376,
+        "p_value": 0.3929750481971315,
+        "psi": 0.004021380324989101,
+        "outside_reference_range_fraction": 0.0,
+        "flag": false
+      },
+      "thickness": {
+        "ks_statistic": 0.04835776024051108,
+        "p_value": 0.6484890244545597,
+        "psi": 0.015899172307254544,
+        "outside_reference_range_fraction": 0.0,
+        "flag": false
+      }
+    },
+    "any_flag": false,
+    "policy": "KS p<0.01/5 plus statistic>0.2; PSI descriptive; input shift is not model performance loss"
+  },
+  "synthetic_frequency_shift_replay": {
+    "features": {
+      "frequency": {
+        "ks_statistic": 0.38241262683201793,
+        "p_value": 8.275519181962187e-30,
+        "psi": 1.4122128162733092,
+        "outside_reference_range_fraction": 0.09333333333333334,
+        "flag": true
+      },
+      "angle": {
+        "ks_statistic": 0.04384817737692592,
+        "p_value": 0.7607421753558052,
+        "psi": 0.026671068111636144,
+        "outside_reference_range_fraction": 0.0,
+        "flag": false
+      },
+      "chord": {
+        "ks_statistic": 0.030574971815107155,
+        "p_value": 0.9795928352556529,
+        "psi": 0.014532850649356851,
+        "outside_reference_range_fraction": 0.0,
+        "flag": false
+      },
+      "velocity": {
+        "ks_statistic": 0.05919954904171376,
+        "p_value": 0.3929750481971315,
+        "psi": 0.004021380324989101,
+        "outside_reference_range_fraction": 0.0,
+        "flag": false
+      },
+      "thickness": {
+        "ks_statistic": 0.04835776024051108,
+        "p_value": 0.6484890244545597,
+        "psi": 0.015899172307254544,
+        "outside_reference_range_fraction": 0.0,
+        "flag": false
+      }
+    },
+    "any_flag": true,
+    "policy": "KS p<0.01/5 plus statistic>0.2; PSI descriptive; input shift is not model performance loss"
+  }
+}
